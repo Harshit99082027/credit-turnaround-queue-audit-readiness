@@ -1,0 +1,18 @@
+{
+  "n": 5000,
+  "simulated": true,
+  "daily_capacity": 215,
+  "sla_days": 5,
+  "fifo_median_tat": 3.0,
+  "fifo_breach_pct": 13.92,
+  "gated_median_tat": 3.0,
+  "gated_breach_pct": 5.26,
+  "fifo_high_risk_breach_pct": 12.74,
+  "gated_high_risk_breach_pct": 5.82,
+  "incomplete_pct": 22.76,
+  "audit_ready_pct": 73.58,
+  "incomplete_median_tat_fifo": 6.0,
+  "complete_median_tat_fifo": 2.0,
+  "rework_days_total": 3949,
+  "value_in_incomplete_files_cr": 1017.6
+}
